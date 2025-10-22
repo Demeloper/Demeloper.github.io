@@ -4,9 +4,8 @@ html {
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-header{
-    color: #0f172a;
-}
+
+
 body {
     font-family: 'Inter', 'Roboto', 'Sans-serif';
     line-height: 1.6;
@@ -20,7 +19,7 @@ body {
       /* Color Palette */
   --color-bg: #0f172a;         /* Deep blue/gray background */
   --color-surface: #1e293b;    /* Slightly lighter sections */
-  --color-text: #f8fafc;       /* Main text */
+  --color-text: #000000;       /* Main text */
   --color-accent: #38bdf8;     /* Accent (cyan/sky blue) */
   --color-muted: #94a3b8;      /* Subtle gray text */
       /* Typography scale */
