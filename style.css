@@ -2,18 +2,16 @@ html {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
-}
-
-html {
     scroll-behavior: smooth;
 }
-
+header{
+    color: #0f172a;
+}
 body {
     font-family: 'Inter', 'Roboto', 'Sans-serif';
     line-height: 1.6;
     background-color: beige;
-    color: lightblue;
+    color: midnightblue;
     -webkit-font-smoothing: antialiased;
     padding-inline: 1rem;
 }
