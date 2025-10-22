@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', 'Roboto', 'Sans-serif';
+    line-height: 1.6;
+    background-color: beige;
+    color: lightblue;
+    -webkit-font-smoothing: antialiased;
+    padding-inline: 1rem;
+}
+
+:root {
+      /* Color Palette */
+  --color-bg: #0f172a;         /* Deep blue/gray background */
+  --color-surface: #1e293b;    /* Slightly lighter sections */
+  --color-text: #f8fafc;       /* Main text */
+  --color-accent: #38bdf8;     /* Accent (cyan/sky blue) */
+  --color-muted: #94a3b8;      /* Subtle gray text */
+      /* Typography scale */
+  --font-base: 16px;
+  --font-heading: 2.5rem;
+  --font-subheading: 1.5rem;
+
+    /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+
+    /* Container width */
+  --max-width: 1000px;
+
+}
+
+.container {
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-block: var(--space-md);
+}
+
+section {
+  padding-block: var(--space-lg);
+  border-bottom: 1px solid var(--color-surface);
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: var(--font-heading);
+  margin-bottom: var(--space-md);
+}
+
+h2 {
+  font-size: var(--font-subheading);
+  margin-bottom: var(--space-sm);
+}
+
+p {
+  color: var(--color-muted);
+  margin-bottom: var(--space-sm);
+}
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover, a:focus {
+  color: #7dd3fc; /* lighter accent */
+}
