@@ -77,3 +77,28 @@ a {
 a:hover, a:focus {
   color: #7dd3fc; /* lighter accent */
 }
+
+
+.about-grid {
+  display: grid;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.about-photo {
+  width: 180px;
+  border-radius: 50%;
+  border: 3px solid var(--color-accent);
+}
+
+.about-text p {
+  margin-bottom: var(--space-sm);
+  color: var(--color-muted);
+}
+
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: 200px 1fr;
+    gap: var(--space-lg);
+  }
+}
