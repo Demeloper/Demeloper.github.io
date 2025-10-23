@@ -1,75 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Portfolio • Dimitrios Samouris</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="color-scheme" content="light dark">
 </head>
- 
- 
-<body>   
-    <header>
-     <h1>Dimitrios Samouris</h1>
-     <h2>Full-Stack Developer</h2>
-    
+<body>
+  <header class="navbar">
+    <div class="container nav-row">
+      <div class="brand">
+        <h1>Dimitrios Samouris</h1>
+        <h2>Full-Stack Developer</h2>
+      </div>
 
-    
-    <button id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">    <!-- your icon --> </button>
+      <!-- Mobile menu button -->
+      <button id="nav-toggle"
+              class="menu-toggle"
+              aria-expanded="false"
+              aria-controls="site-nav"
+              aria-label="Open menu">
+        Menu
+      </button>
 
-    <nav id="site-nav" hidden>
+      <!-- Primary nav -->
+      <nav id="site-nav" class="nav-links" aria-label="Primary navigation" hidden>
         <ul>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul> 
-        </nav>
-    </header>
-
-<main>
-    <section id="skills">Skills: ...</section>
-    <section id="projects">Projects I worked on: 
-    <article class="project">
-    <a class="project__thumb" href="LIVE_URL">
-        <img src="assets/placeholder.jpg" alt="Description">
-        <h3 class="project__title">Reponsive Startup Page</h3>
-        <p class="prject__desc">A clean, mobile-first landing page built  with HTML5 and CSS Grid to showcase responsive design skills.</p>
-        <ul class="project__tech">
-            <li>HTML</li><li>CSS</li><li>Flexbox</li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="project__actions">
-            <a href="Live Demo (coming soon)"></a>
-            <a href="View Code (coming soon)"></a>
-        </div>
-    </a>
-    </article>
-</section> 
-    
-    <section id="about" class="container"> 
-        <h2>About Me</h2>
-        <div class="about-grid"></div>
-        <img src="assets/profile.jpg" alt="Photo of [Dimitrios Samouris]" class="about-photo">
-        <div class="about-text">
-        <p>Hi! I’m Dimitrios Samouris, a web developer who loves turning ideas into clean, functional websites. 
-            I enjoy working with HTML, CSS, and JavaScript, and I’m currently learning React and Node.js.
-        </p>
-        <p>I started coding because i wanted to understand how the web works and create tools people actually use.</p>
-        <p>Right now I’m focused on improving my front-end skills and building small, practical projects — like this random joke generator — to prepare for my first full-time developer role.</p>
+      </nav>
+    </div>
+  </header>
 
-        </div>
+  <main>
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <p>HTML • CSS • JavaScript • (learning) React & Node.js</p>
     </section>
-    <section id="contact"><p class="project_contact">Contact:</p> 
-          <ul class="project_contact">
-            <li>email: ntemis200@hotmail.com</li><li>tel: +44 0733057276</li>
-            </ul>
-</section>
-</main>
-<footer>
-    <p>© 2025 Dimitrios Samouris</p>
-</footer>
 
-<script src="script.js"></script>
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2>Projects I worked on</h2>
+
+      <div class="auto-grid">
+        <article class="card project">
+          <a class="project__thumb" href="LIVE_URL" aria-label="Open Responsive Startup Page (live)">
+            <img src="assets/placeholder.jpg" alt="Preview of Responsive Startup Page" loading="lazy" decoding="async" width="1200" height="800">
+          </a>
+          <div class="project__body">
+            <h3 class="project__title">Responsive Startup Page</h3>
+            <p class="project__desc">
+              A clean, mobile-first landing page built with HTML5 and CSS Grid to showcase responsive design skills.
+            </p>
+            <ul class="project__tech">
+              <li>HTML</li><li>CSS</li><li>Flexbox</li>
+            </ul>
+            <div class="project__actions">
+              <a href="#" aria-disabled="true">Live Demo (coming soon)</a>
+              <a href="#" aria-disabled="true">View Code (coming soon)</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Example: Random Joke Generator card -->
+        <article class="card project">
+          <a class="project__thumb" href="./projects/jokes/">
+            <img src="assets/jokes-thumb.jpg" alt="Random Joke Generator preview" loading="lazy" decoding="async" width="1200" height="800">
+          </a>
+          <div class="project__body">
+            <h3 class="project__title">Random Joke Generator</h3>
+            <p class="project__desc">Small JS project fetching jokes and rendering them with minimal UI.</p>
+            <ul class="project__tech">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="project__actions">
+              <a href="./projects/jokes/">Live Demo</a>
+              <a href="https://github.com/yourname/jokes" target="_blank" rel="noreferrer">View Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img src="assets/profile.jpg" alt="Photo of Dimitrios Samouris" class="about-photo" width="800" height="800" loading="lazy" decoding="async">
+        <div class="about-text">
+          <p>Hi! I’m Dimitrios Samouris, a web developer who loves turning ideas into clean, functional websites.
+             I enjoy working with HTML, CSS, and JavaScript, and I’m currently learning React and Node.js.</p>
+          <p>I started coding because I wanted to understand how the web works and create tools people actually use.</p>
+          <p>Right now I’m focused on improving my front-end skills and building small, practical projects — like this random joke generator — to prepare for my first full-time developer role.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:ntemis200@hotmail.com">ntemis200@hotmail.com</a></li>
+        <li><strong>Tel:</strong> <a href="tel:+44733057276">+44 0733057276</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="section container">
+    <p>© <span id="year"></span> Dimitrios Samouris</p>
+  </footer>
+
+  <!-- IMPORTANT: if your file is named ".js", either rename it to "script.js" OR change src below to ".js" -->
+  <script src="script.js"></script>
 </body>
 </html>
-
