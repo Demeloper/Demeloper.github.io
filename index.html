@@ -1,24 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
-<header>
-    <h1>Dimitrios Samouris</h1>
-    <h2>Full-Stack Developer</h2>
-    <nav></nav>
-</header>
+</head>
+ 
+ 
+<body>   
+    <header>
+     <h1>Dimitrios Samouris</h1>
+     <h2>Full-Stack Developer</h2>
+    
+
+    
+    <button id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">    <!-- your icon --> </button>
+
+    <nav id="site-nav" hidden>
+        <ul>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul> 
+        </nav>
+    </header>
 
 <main>
-    <section id="skills">
-        Skills: 
-         
-        
-    </section>
-<section id="projects">Projects i worked on: 
-
-<article class="project">
+    <section id="skills">Skills: ...</section>
+    <section id="projects">Projects I worked on: 
+    <article class="project">
     <a class="project__thumb" href="LIVE_URL">
         <img src="assets/placeholder.jpg" alt="Description">
         <h3 class="project__title">Reponsive Startup Page</h3>
@@ -32,33 +44,32 @@
         </div>
     </a>
     </article>
-</section>
+</section> 
     
-    <section id="about" class="container"></section> 
-    <h2>About Me</h2>
-    <div class="about-grid"></div>
-    <img src="assets/profile.jpg" alt="Photo of [Dimitrios Samouris]" class="about-photo">
-    <div class="about-text">
+    <section id="about" class="container"> 
+        <h2>About Me</h2>
+        <div class="about-grid"></div>
+        <img src="assets/profile.jpg" alt="Photo of [Dimitrios Samouris]" class="about-photo">
+        <div class="about-text">
         <p>Hi! I’m Dimitrios Samouris, a web developer who loves turning ideas into clean, functional websites. 
             I enjoy working with HTML, CSS, and JavaScript, and I’m currently learning React and Node.js.
         </p>
         <p>I started coding because i wanted to understand how the web works and create tools people actually use.</p>
         <p>Right now I’m focused on improving my front-end skills and building small, practical projects — like this random joke generator — to prepare for my first full-time developer role.</p>
 
-    </div>
+        </div>
+    </section>
     <section id="contact"><p class="project_contact">Contact:</p> 
           <ul class="project_contact">
             <li>email: ntemis200@hotmail.com</li><li>tel: +44 0733057276</li>
             </ul>
-          </section>
-<p> 
-    Hey there, 
-    I am a Full-Stack Developer based in the UK 
-    trying to make a freaking living out of coding innit.
-</p>
+</section>
 </main>
-
-
 <footer>
-
+    <p>© 2025 Dimitrios Samouris</p>
 </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
