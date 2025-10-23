@@ -7,34 +7,85 @@ html {
 
 
 body {
-    font-family: 'Inter', 'Roboto', 'Sans-serif';
+    font-family: "Poppins", sans-serif;
     line-height: 1.6;
-    background-color: beige;
-    color: midnightblue;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     padding-inline: 1rem;
 }
 
-:root {
-      /* Color Palette */
-  --color-bg: #0f172a;         /* Deep blue/gray background */
-  --color-surface: #1e293b;    /* Slightly lighter sections */
-  --color-text: #000000;       /* Main text */
-  --color-accent: #38bdf8;     /* Accent (cyan/sky blue) */
-  --color-muted: #94a3b8;      /* Subtle gray text */
-      /* Typography scale */
-  --font-base: 16px;
-  --font-heading: 2.5rem;
-  --font-subheading: 1.5rem;
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #1e293b;
+  position: relative;
+}
 
-    /* Spacing */
-  --space-xs: 0.5rem;
-  --space-sm: 1rem;
-  --space-md: 2rem;
-  --space-lg: 4rem;
+#site-nav {
+  position: absolute;
+  top: 100%;
+  right: 0%;
+  background-color: #1e293b;
+  width: 200px;
+  border-radius: 0 0 8px 8px;
+  overflow: hidden;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.3s ease;
+}
 
-    /* Container width */
-  --max-width: 1000px;
+#nav-toggle[aria-expanded="true"] + #site-nav {
+  transform: scaleY(1);
+}
+
+#site-nav ul{
+  list-style: none;
+}
+
+#site-nav li {
+  border-bottom: 1px solid #334155;
+}
+
+#site-nav a {
+  display: block;
+  padding: 1rem;
+  text-decoration: none;
+  color: #f8fafc;
+  transition: background-color 0.2s;
+}
+
+#site-nav a:hover {
+  background-color: #334155;
+}
+
+@media (max-width: 768px) {
+  #nav-toggle {
+    display: block;
+  }
+  #site-nav {
+    width: 100%;
+  }
+}
+
+@media (min-width: 769px) {
+  #site-nav {
+    position: static;
+    transform: none;
+    display: block;
+    width: auto;
+    background: none;
+  }
+  #site-nav ul {
+    display: flex;
+    gap: 2rem;
+  }
+#nav-toggle {
+  display: none;
+}
 
 }
 
